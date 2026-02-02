@@ -1,0 +1,44 @@
+# ==================================================
+# Keil µVision build artifacts (NEVER commit)
+# ==================================================
+Objects/
+Listings/
+DebugConfig/
+
+# RTE build output (generated per target)
+RTE/_Target_*/
+
+# Binary build outputs
+*.axf
+*.elf
+*.map
+*.htm
+*.build_log.htm
+
+# ==================================================
+# Keil user-specific IDE state (machine-dependent)
+# ==================================================
+*.uvoptx
+*.uvguix
+*.uvguix.*
+*.uvgui*
+
+# Event recorder / trace data
+EventRecorderStub.scvd
+*.scvd
+
+# ==================================================
+# CMSIS / CubeMX generator metadata (NOT source)
+# ==================================================
+*.cbuild-gen.yml
+*.cbuild-gen-idx.yml
+*.cgen.yml
+
+# ==================================================
+# OS / editor junk
+# ==================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.bak
